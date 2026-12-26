@@ -1,0 +1,33 @@
+{
+    "name": "nera-pro-netlify-20261226",
+    "version": "1.0.0",
+    "type": "module",
+    "private": true,
+    "scripts": {
+        "dev": "nera dev",
+        "build": "nera build",
+        "serve": "nera serve",
+        "validate": "nera validate",
+        "check": "nera build --check"
+    },
+    "dependencies": {
+        "@nera-static/nera": "^1.37.0",
+        "@nera-static/plugin-contact-form": "^2.0.0",
+        "@nera-static/plugin-images": "^1.1.0",
+        "@nera-static/plugin-navigation": "^3.2.0",
+        "@nera-static/plugin-one-page": "^3.1.0",
+        "@nera-static/plugin-sitemap": "^1.2.0",
+        "@nera-static/plugin-social-media-links": "^3.0.0",
+        "@nera-static/plugin-stacks": "^2.5.0",
+        "@nera-static/plugin-structured-data": "^2.0.0",
+        "@nera-static/theme-werkbank": "^1.0.1"
+    },
+    "overrides": {
+        "js-beautify": {
+            "glob": "^14.0.2",
+            "editorconfig": {
+                "minimatch": "^11.0.1"
+            }
+        }
+    }
+}
