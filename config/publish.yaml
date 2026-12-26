@@ -1,0 +1,4 @@
+target: netlify
+repository: dev-michab/nera-pro-netlify-20261226
+netlify:
+  site_id: 90dc23ce-62fd-4f80-a579-0b5d728376f9
