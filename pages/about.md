@@ -14,3 +14,5 @@ The workshop started with repairs and one staircase a year. Today we build about
 ## Training
 
 We have trained 23 apprentices. Eleven of them still work here.
+
+Edited in Nera Pro
